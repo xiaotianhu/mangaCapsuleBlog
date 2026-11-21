@@ -1,7 +1,7 @@
 ---
 id: release-log-1.33
-title: 漫画胶囊 1.33 버전 출시~
-excerpt: '신버전 출시, 새로운 대작 환영합니다~'
+title: "만화캡슐 1.33 버전 출시~"
+excerpt: "일부 EPUB 파일 열기 오류와 스크롤 모드에서 간헐적으로 이미지가 흐려지는 문제를 수정하고 파일 오류 안내를 추가했습니다."
 category: 공용
 readTime: 1 min read
 date: 2025年12月15日

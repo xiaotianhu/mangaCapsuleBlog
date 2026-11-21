@@ -1,7 +1,7 @@
 ---
 id: kindle-manga-to-ipad
-title: Kindle 서비스 종료 후, 모아둔 漫画를 아이패드/아이폰에서 계속 보는 방법 (2026)
-excerpt: MOBI/AZW3漫画는 형식 변환 없이 iOS에서 바로 읽기 가능; Kindle 기기 안의 책을 꺼내는 방법까지 한 번에 정리
+title: "Kindle 서비스 종료 후, 모아둔 만화를 아이패드/아이폰에서 계속 보는 방법 (2026)"
+excerpt: "MOBI/AZW3 만화를 형식 변환 없이 iOS에서 바로 읽는 방법과 Kindle 기기 속 도서 파일을 꺼내는 방법을 한 번에 정리했습니다."
 category: 강좌
 readTime: 5 min read
 date: 2026年7月9日

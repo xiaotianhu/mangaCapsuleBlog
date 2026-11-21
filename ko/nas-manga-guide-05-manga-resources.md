@@ -1,7 +1,7 @@
 ---
 id: nas-manga-guide-05-manga-resources
-title: 만화 리소스는 어디서 찾나요? 다운로드 채널 총정리
-excerpt: 'Kmoe에서 차원견까지,贴吧에서闲鱼까지——만화 리소스 다운로드 채널을 한번에 설명해 드리겠습니다'
+title: "만화 리소스는 어디서 찾나요? 다운로드 채널 총정리"
+excerpt: "주요 만화 아카이브와 커뮤니티 등 다양한 만화 리소스 채널과 포맷별 특징을 한 번에 정리해 드립니다."
 category: 리소스
 readTime: 5 min read
 date: 2026年5月30日

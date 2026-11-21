@@ -1,6 +1,6 @@
 ---
 id: release-log-1.45
-title: 漫画胶囊 1.45 버전 출시~
+title: "만화캡슐 1.45 버전 출시~"
 excerpt: '추석 연휴 동안 준비한 최적화: CBR 수정, ZIP/EPUB 파싱 속도 향상, PDF 스트리밍 파싱…'
 category: 공개
 readTime: 2 min read

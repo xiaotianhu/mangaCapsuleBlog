@@ -1,7 +1,7 @@
 ---
 id: nas-manga-guide-04-manga-formats
-title: 만화 포맷은 어떻게 선택할까? 7가지 포맷 한 번에 설명해 드리겠습니다
-excerpt: 'EPUB, ZIP, PDF, MOBI——같은 만화에这么多 포맷이 있는데,到底 어느 걸 다운로드해야 할까요?'
+title: "만화 포맷은 어떻게 선택할까? 7가지 포맷 한 번에 설명해 드리겠습니다"
+excerpt: "EPUB, ZIP, CBZ, CBR, PDF, MOBI 등 다양한 만화 파일 포맷의 차이와 어떤 포맷을 선택해 소장하면 좋을지 깔끔하게 정리합니다."
 category: 튜토리얼
 readTime: 5 min read
 date: 2026年5月30日

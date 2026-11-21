@@ -1,7 +1,7 @@
 ---
 id: "release-log-1.33"
 title: "漫画胶囊1.33版本上线~"
-excerpt: "新版上线，新搞大活儿 欢迎关注~"
+excerpt: "修复部分 EPUB 无法打开与滚动模式偶发图片模糊的问题，并补充了文件无法打开时的排查说明。"
 category: "公共"
 readTime: "1 min read"
 date: "2025年12月15日"

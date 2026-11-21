@@ -1,7 +1,7 @@
 ---
 id: release-log-1.40
 title: 漫畫膠囊1.40版本上線~
-excerpt: 1.40增加了好多新功能~
+excerpt: "1.40 增加了許多新功能與閱讀體驗優化~"
 category: 公共
 readTime: 1 min read
 date: 2026年05月20日

@@ -1,7 +1,7 @@
 ---
 id: ipad-nas-manga-tutorial
-title: 'iPad와 NAS로 만화 보기 튜토리얼:群晖/극공간/비우/녹联 전체 브랜드 설정 가이드'
-excerpt: 'iPad와 NAS로 만화 보기 튜토리얼,群晖,극공간,비우,녹联 등 주요 브랜드 지원'
+title: "iPad와 NAS로 만화 보기 튜토리얼: 시놀로지/ZSpace/fnOS/UGREEN 전체 브랜드 설정 가이드"
+excerpt: "iPad와 NAS로 만화를 스트리밍해 보는 설정 가이드로 시놀로지, ZSpace, fnOS, UGREEN 등 주요 브랜드를 지원합니다."
 category: 공용
 readTime: 10 min read
 date: 2026年5月21日

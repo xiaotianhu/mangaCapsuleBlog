@@ -1,7 +1,7 @@
 ---
 id: release-log-1.35
 title: 漫畫膠囊1.35版本上線~
-excerpt: 最近一波功能更新和bug fix
+excerpt: "1.35 版本優化條漫右滑關閉、移動檔案新建資料夾與手機端手勢呼出側欄，並修復合併閱讀順序與百度網盤目錄重新整理問題。"
 category: 公共
 readTime: 1 min read
 date: 2026年1月25日

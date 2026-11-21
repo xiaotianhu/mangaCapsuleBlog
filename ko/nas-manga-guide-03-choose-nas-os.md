@@ -1,7 +1,7 @@
 ---
 id: nas-manga-guide-03-choose-nas-os
-title: NAS 시스템은 어떻게 선택할까? 4대 주요 시스템 비교 분석
-excerpt: '群晖,飞牛,极空间,绿联——2026년 NAS 시스템은 어떻게 선택하는지 한篇文章으로 명확하게 설명'
+title: "NAS 시스템은 어떻게 선택할까? 4대 주요 시스템 비교 분석"
+excerpt: "시놀로지(Synology), fnOS, ZSpace, UGREEN 등 2026년 주요 NAS 시스템의 장단점과 만화 보관용 선택 기준을 한 편의 글로 정리했습니다."
 category: 강좌
 readTime: 8 min read
 date: 2026年5月30日

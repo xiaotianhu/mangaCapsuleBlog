@@ -1,7 +1,7 @@
 ---
 id: release-log-1.36
 title: 漫畫膠囊1.36版本上線~
-excerpt: 最近一波功能更新和bug fix
+excerpt: "1.36 版本新增 AZW3 格式支援、書櫃「無字模式」與已讀/未讀篩選、磁碟改名排序與單本書清快取，並修復 MOBI 排序掉頁。"
 category: 公共
 readTime: 1 min read
 date: 2026年3月10日

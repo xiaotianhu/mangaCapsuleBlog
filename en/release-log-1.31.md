@@ -1,7 +1,7 @@
 ---
 id: release-log-1.31
 title: Manga Capsule version 1.31 is now available~
-excerpt: 'New version released, something big is happening. Follow us~'
+excerpt: "Adds horizontal spread page splitting, smoother page-turn curl on large books, Baidu Netdisk folder refresh fix, and Mac drag-and-drop open."
 category: Public
 readTime: 1 min read
 date: '2025-12-05'

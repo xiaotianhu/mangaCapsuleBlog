@@ -1,7 +1,7 @@
 ---
 id: aliyun-drive-manga-ipad
-title: 아이패드/아이폰에서阿里云盘漫画를 바로 보는 방법은? 다운로드 없이 바로 읽는 튜토리얼 (2026)
-excerpt: 阿里云盘의 ZIP/CBZ/PDF漫画를 iOS에서 스트리밍으로 바로 읽기, 다운로드도 없고 저장 공간도 차지하지 않음
+title: "아이패드/아이폰에서 알리바바 클라우드(Aliyun Drive) 만화를 바로 보는 방법 (2026)"
+excerpt: "알리바바 클라우드(Aliyun Drive)의 ZIP/CBZ/PDF 만화를 iOS에서 다운로드 없이 스트리밍으로 바로 읽고 저장 공간도 절약하는 방법"
 category: 튜토리얼
 readTime: 5 min read
 date: 2026年7月9日

@@ -1,7 +1,7 @@
 ---
 id: release-log-1.31
 title: 漫画胶囊1.31版本上线~
-excerpt: 新版上線，新搞大活兒 歡迎關注~
+excerpt: "新增橫向大圖拆分閱讀功能，優化多頁仿真翻頁流暢度、單雙欄判斷、百度網盤重新整理與 Mac 拖曳開啟體驗。"
 category: 公共
 readTime: 1 min read
 date: 2025年12月5日

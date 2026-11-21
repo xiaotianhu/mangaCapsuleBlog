@@ -148,3 +148,4 @@ NAS 存漫画 → SMB/WebDAV 协议 → 漫画胶囊流式读取 → 3秒开看�
 > - [NAS 漫画终极方案：在 iPad 上秒开你的私人漫画库](/zh/blog/nas-manga-reading-complete-guide)
 > - [NAS 漫画阅读器：把共享文件夹变成私人漫画库](/zh/nas-manga-reader/)
 > - [NAS 漫画指南总览](/zh/nas/)
+> - 按机器看步骤：[群晖](/zh/synology-manga-reader/)、[飞牛](/zh/fnos-manga-reader/)、[绿联](/zh/ugreen-manga-reader/)、[极空间](/zh/zspace-manga-reader/)

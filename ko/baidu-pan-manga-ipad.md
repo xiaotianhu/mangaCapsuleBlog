@@ -1,7 +1,7 @@
 ---
 id: baidu-pan-manga-ipad
-title: 아이패드/아이폰에서百度网盘漫画를 바로 보는 방법은? 다운로드 없이 바로 읽는 방법 (2026)
-excerpt: '百度网盘漫画는 로컬에 다운로드할 필요 없이 로그인 권한 부여 후 스트리밍으로 바로 읽기 가능, ZIP/CBZ/PDF 파일은 열면 바로 확인'
+title: "아이패드/아이폰에서 바이두 클라우드(Baidu Netdisk) 만화를 바로 보는 방법 (2026)"
+excerpt: "바이두 클라우드에 저장된 만화를 로컬에 다운로드하지 않고 로그인 연동 후 스트리밍으로 바로 읽는 방법과 ZIP/CBZ/PDF 지원 안내"
 category: 튜토리얼
 readTime: 5 min read
 date: 2026年7月9日

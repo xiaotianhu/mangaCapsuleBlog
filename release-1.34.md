@@ -1,7 +1,7 @@
 ---
 id: "release-log-1.34"
 title: "漫画胶囊1.34版本上线~"
-excerpt: "最近一波功能更新和bug fix"
+excerpt: "1.34 版本正式支持 OPDS 协议（首发适配 Komga），新增音量键翻页与隐藏会员卡片开关，并修复合并下一页尺寸问题。"
 category: "公共"
 readTime: "1 min read"
 date: "2026年1月15日"

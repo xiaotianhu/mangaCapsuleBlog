@@ -1,7 +1,7 @@
 ---
 id: 2025-summary
-title: 漫画캡슐의 2025년 총결산
-excerpt: 漫画캡슐의 2025년 총결산
+title: "만화캡슐 2025년 연말 결산"
+excerpt: "만화캡슐의 2025년 주요 업데이트, 사용자 성장과 앞으로의 개발 방향을 한눈에 돌아봅니다."
 category: 공개
 readTime: 2 min read
 date: 2025年12月31日

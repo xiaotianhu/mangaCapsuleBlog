@@ -1,7 +1,7 @@
 ---
 id: keda-vs-manga-capsule-comparison
-title: 可达漫画 vs 漫画胶囊：2026 年 iOS ローカル漫画リーダーの選び方は？
-excerpt: 可达漫画 vs 漫画胶囊
+title: "Keda漫画 vs マンガカプセル：2026年 iOSローカル漫画リーダーの選び方"
+excerpt: "iOSでNASやローカル漫画を読める「Keda漫画」と「マンガカプセル」を、対応フォーマット・NAS/クラウド機能・読書体験・AI機能・価格の6項目で比較します。"
 category: 公共
 readTime: 1 min read
 date: 2026年5月20日

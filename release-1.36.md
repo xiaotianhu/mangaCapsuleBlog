@@ -1,7 +1,7 @@
 ---
 id: "release-log-1.36"
 title: "漫画胶囊1.36版本上线~"
-excerpt: "最近一波功能更新和bug fix"
+excerpt: "1.36 版本新增 AZW3 格式支持、书架「无字模式」与已读/未读筛选、磁盘改名排序与单本书清缓存，并修复 MOBI 排序丢页。"
 category: "公共"
 readTime: "1 min read"
 date: "2026年3月10日"

@@ -1,7 +1,7 @@
 ---
 id: nas-manga-guide-01-why-nas
-title: NAS에漫画을 저장해야 하는 이유?
-excerpt: '공간 부족, 다중 기기 동기화 번거로움, 관리 혼란——NAS는 단순히 괴짜들의 장난감이 아니라漫画愛好가를 위한 궁극의 솔루션'
+title: "NAS에 만화를 저장해야 하는 이유"
+excerpt: "용량 부족, 기기 간 동기화 번거로움, 파일 관리 혼란을 해결하는 NAS가 왜 만화 애호가를 위한 궁극의 솔루션인지 살펴봅니다."
 category: 튜토리얼
 readTime: 6 min read
 date: 2026年5月26日

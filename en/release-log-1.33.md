@@ -1,7 +1,7 @@
 ---
 id: release-log-1.33
 title: Manga Capsule 1.33 Version Released~
-excerpt: 'New version is live, exciting new features! Welcome to follow~'
+excerpt: "Fixes EPUB opening issues and occasional blurry images in scroll mode, and adds troubleshooting tips for unreadable comic files."
 category: General
 readTime: 1 min read
 date: '2025-12-15'

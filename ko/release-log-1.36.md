@@ -1,7 +1,7 @@
 ---
 id: release-log-1.36
-title: 漫画胶囊 1.36 버전 출시~
-excerpt: 최근 기능 업데이트 및 버그 수정
+title: "만화캡슐 1.36 버전 출시~"
+excerpt: "1.36 버전에서 AZW3 형식 지원, 책장 텍스트 숨김 모드, 읽음/안 읽음 필터, 디스크 이름 변경·정렬 및 개별 책 캐시 삭제를 추가하고 MOBI 정렬 오류를 수정했습니다."
 category: 공용
 readTime: 1 min read
 date: 2026年3月10日

@@ -1,7 +1,7 @@
 ---
 id: release-log-1.34
-title: 漫画胶囊 1.34 버전 출시~
-excerpt: 최근 기능 업데이트 및 버그 수정
+title: "만화캡슐 1.34 버전 출시~"
+excerpt: "1.34 버전에서 OPDS 프로토콜(Komga 우선 지원)을 정식 지원하며, 볼륨 키 넘김 및 멤버십 카드 숨김 설정, 다음 페이지 병합 크기 오류를 수정했습니다."
 category: 일반
 readTime: 1 min read
 date: 2026年1月15日

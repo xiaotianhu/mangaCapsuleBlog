@@ -1,7 +1,7 @@
 ---
 id: release-log-1.34
 title: 漫画胶囊1.34バージョンがリリース~
-excerpt: 最近の機能アップデートとbug fix
+excerpt: "1.34ではOPDSプロトコル（まずはKomga対応）を実装し、音量ボタンでのページめくりや会員カード非表示設定、次ページ結合のサイズ修正を追加しました。"
 category: 公開
 readTime: 1 min read
 date: 2026年1月15日

@@ -1,9 +1,7 @@
 ---
 id: release-log-1.37
 title: Manga Capsule 1.37 Update Released~
-excerpt: >-
-  Recently got hooked on '凡人修仙' (Ren Xian Xian Xiu), but still managed to push
-  out an update...
+excerpt: "Focused reading upgrades in v1.37: long-press image zoom, two-finger actions, and smoother shelf and reader controls."
 category: Public
 readTime: 2 min read
 date: '2026-03-25'

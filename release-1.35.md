@@ -1,7 +1,7 @@
 ---
 id: "release-log-1.35"
 title: "漫画胶囊1.35版本上线~"
-excerpt: "最近一波功能更新和bug fix"
+excerpt: "1.35 版本优化条漫右滑关闭、移动文件新建文件夹与手机端手势呼出侧栏，并修复合并阅读顺序与百度网盘目录刷新问题。"
 category: "公共"
 readTime: "1 min read"
 date: "2026年1月25日"

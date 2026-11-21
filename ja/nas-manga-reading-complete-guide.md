@@ -202,6 +202,6 @@ NAS保存 → 漫画胶囊がストリーミング読み取り → 待ち時間�
 > 📥 [漫画胶囊をダウンロード](https://apps.apple.com/cn/app/%E6%BC%AB%E7%94%BB%E8%83%B6%E5%9B%8A-nas-%E6%9C%AC%E5%9C%B0%E6%BC%AB%E7%94%BB%E9%98%85%E8%AF%BB%E5%99%A8/id6737119574?ppid=a6c5ba86-6cba-430d-907c-bbdb1455847b)
 >
 > 🔗 関連記事：
-> - [Komga漫画サーバー iOS使用ガイド](/zh/komga-manga-reader)
-> - [OPDS漫画読書ガイド](/zh/opds-manga-reader)
+> - [Komga漫画サーバー iOS使用ガイド](/zh/komga-manga-reader/)
+> - [OPDS漫画読書ガイド](/zh/opds-manga-reader/)
 > - [NAS漫画リーダー：共有フォルダをプライベート漫画庫に変える](/zh/nas-manga-reader/)

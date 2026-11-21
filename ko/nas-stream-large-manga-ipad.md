@@ -1,7 +1,7 @@
 ---
 id: nas-stream-large-manga-ipad
-title: NAS에 수백GB漫画를 iPad에서 바로 보는 방법은? 다운로드 없는 스트리밍 읽기 솔루션
-excerpt: 'NAS에 있는 수백GB漫画, iPad에서 바로 스트리밍으로 읽기, 다운로드 불필요'
+title: "NAS에 수백 GB 만화를 iPad에서 바로 보는 방법은? 다운로드 없는 스트리밍 읽기 솔루션"
+excerpt: "NAS에 저장된 수백 GB 분량의 만화를 다운로드 없이 iPad에서 바로 스트리밍으로 읽는 방법을 안내합니다."
 category: 공개
 readTime: 8 min read
 date: 2026年5月21日

@@ -202,6 +202,6 @@ NAS 저장 → 만화 캡슐 스트리밍 읽기 → 기다림 없음, 다운로
 > 📥 [만화 캡슐 다운로드](https://apps.apple.com/cn/app/%E6%BC%AB%E7%94%BB%E8%83%B6%E5%9B%8A-nas-%E6%9C%AC%E5%9C%B0%E6%BC%AB%E7%94%BB%E9%98%85%E8%AF%BB%E5%99%A8/id6737119574?ppid=a6c5ba86-6cba-430d-907c-bbdb1455847b)
 >
 > 🔗 관련 읽기:
-> - [Komga 만화 서버 iOS 사용 가이드](/zh/komga-manga-reader)
-> - [OPDS 만화 읽기 가이드](/zh/opds-manga-reader)
+> - [Komga 만화 서버 iOS 사용 가이드](/zh/komga-manga-reader/)
+> - [OPDS 만화 읽기 가이드](/zh/opds-manga-reader/)
 > - [NAS 만화 리더기: 공유 폴더를 개인 만화 라이브러리로](/zh/nas-manga-reader/)

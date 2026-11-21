@@ -1,7 +1,7 @@
 ---
 id: release-log-1.34
 title: Manga Capsule 1.34 Released~
-excerpt: Recent wave of feature updates and bug fixes
+excerpt: "Adds OPDS support (starting with Komga), toggles for volume-key page turning and hiding the membership card, plus a merge-next-page sizing fix."
 category: Public
 readTime: 1 min read
 date: '2026-01-15'

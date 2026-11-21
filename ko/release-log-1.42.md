@@ -1,6 +1,6 @@
 ---
 id: release-log-1.42
-title: 漫画胶囊 1.42 버전 출시~
+title: "만화캡슐 1.42 버전 출시~"
 excerpt: '한여름 두 버전 합본: 123 클라우드, 이미지 저장으로 책 만들기, WIFI 책 전송, 시뮬레이션 넘김 중철……'
 category: 공개
 readTime: 2 min read

@@ -1,7 +1,7 @@
 ---
 id: release-log-1.36
 title: Manga Capsule Version 1.36 Released~
-excerpt: Recent feature updates and bug fixes
+excerpt: "Adds AZW3 support, clean cover-only bookshelf mode, read/unread filters, drive reordering, per-book cache clearing, and MOBI page order fixes."
 category: Public
 readTime: 1 min read
 date: '2026-03-10'

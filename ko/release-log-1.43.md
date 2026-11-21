@@ -1,6 +1,6 @@
 ---
 id: release-log-1.43
-title: 漫画胶囊 1.43 버전 출시~
+title: "만화캡슐 1.43 버전 출시~"
 excerpt: '소규모 업데이트들, 다양한 사용자 피드백 문제를 수정했습니다. 계속 피드백해주시고 응원해주세요~'
 category: 공용
 readTime: 1 min read

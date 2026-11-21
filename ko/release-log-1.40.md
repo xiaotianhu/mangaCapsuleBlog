@@ -1,6 +1,6 @@
 ---
 id: release-log-1.40
-title: 漫画胶囊 1.40 버전 출시~
+title: "만화캡슐 1.40 버전 출시~"
 excerpt: 1.40에 많은 새 기능이 추가되었습니다~
 category: 공용
 readTime: 1 min read

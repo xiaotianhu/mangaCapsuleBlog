@@ -1,7 +1,7 @@
 ---
 id: release-log-1.35
 title: Manga Capsule 1.35 Released~
-excerpt: Recent feature updates and bug fixes
+excerpt: "Adds swipe-right to close for webtoons, folder creation while moving files, swipeable phone sidebar, and fixes merge order and Baidu Netdisk refresh."
 category: Public
 readTime: 1 min read
 date: '2026-01-25'

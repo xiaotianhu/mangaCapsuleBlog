@@ -116,3 +116,5 @@ SMB 还可以用 iPad「文件」App 作独立检查：在「浏览」的更多�
 遇到无法定位的问题，可以在漫画胶囊**「我的 → 联系我们」**反馈，提供设备与系统版本、应用版本、NAS 系统版本、协议、格式和报错截图。不要发送账号密码、授权令牌或私人服务器的完整访问信息。
 
 [在 App Store 查看漫画胶囊](https://apps.apple.com/cn/app/id6737119574)。继续查看 [NAS 漫画阅读器指南](/zh/nas-manga-reader/)、[CBZ/CBR 打开与排查](/zh/blog/cbz-cbr-open-iphone-ipad)、[iPad 漫画阅读器指南](/zh/ipad-manga-reader/)。
+
+本页讲的是通用做法，各家 NAS 的开关位置和端口不一样，按你的机器对号入座：[群晖](/zh/synology-manga-reader/)、[飞牛 fnOS](/zh/fnos-manga-reader/)、[绿联 UGOS Pro](/zh/ugreen-manga-reader/)、[极空间](/zh/zspace-manga-reader/)。

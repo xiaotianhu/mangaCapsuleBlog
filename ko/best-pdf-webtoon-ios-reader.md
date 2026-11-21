@@ -1,7 +1,7 @@
 ---
 id: best-pdf-webtoon-ios-reader
-title: 'PDF 한국만화를 보는 데 가장 적합한 iOS 만화 리더기: 웹툰 체험 비교 분석 (2026)'
-excerpt: 'PDF 한국만화/웹툰을 iOS에서 어떤 리더기로 보는 것이 가장 좋을까? 만화 캡슐,可达漫画, Panels 등 비교'
+title: "PDF 한국만화를 보는 데 가장 적합한 iOS 만화 리더기: 웹툰 체험 비교 분석 (2026)"
+excerpt: "PDF 한국만화·웹툰을 iOS에서 어떤 리더기로 보는 것이 가장 좋을까? 만화캡슐, Keda 만화, Panels 등을 비교했습니다."
 category: 공개
 readTime: 9 min read
 date: 2026年5月21日

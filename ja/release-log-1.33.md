@@ -1,7 +1,7 @@
 ---
 id: release-log-1.33
 title: 漫画胶囊 1.33バージョンリリース~
-excerpt: 新版リリース、新しい大きな仕事へようこそ~
+excerpt: "一部のEPUBが開けない不具合とスクロールモードで画像がぼやける問題を修正し、ファイルが開けない場合の案内を追加しました。"
 category: 公開
 readTime: 1 min read
 date: 2025年12月15日

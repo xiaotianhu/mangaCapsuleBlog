@@ -1,7 +1,7 @@
 ---
 id: keda-vs-manga-capsule-comparison
 title: 可達漫畫 vs 漫畫膠囊：2026 年 iOS 本地漫畫閱讀器怎麼選？
-excerpt: 可達漫畫 vs 漫畫膠囊
+excerpt: "兩款 iOS 漫畫閱讀器都支援 NAS 與本地檔案；從格式支援、雲端/NAS 能力、閱讀體驗與價格維度對比可達漫畫與漫畫膠囊。"
 category: 公共
 readTime: 1 min read
 date: 2026年5月20日

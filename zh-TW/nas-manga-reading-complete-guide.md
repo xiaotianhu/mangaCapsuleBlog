@@ -202,6 +202,6 @@ NAS 儲存 → 漫畫膠囊串流讀取 → 不用等、不用下載、畫質還
 > 📥 [下載漫畫膠囊](https://apps.apple.com/cn/app/%E6%BC%AB%E7%94%BB%E8%83%B6%E5%9B%8A-nas-%E6%9C%AC%E5%9C%B0%E6%BC%AB%E7%94%BB%E9%98%85%E8%AF%BB%E5%99%A8/id6737119574?ppid=a6c5ba86-6cba-430d-907c-bbdb1455847b)
 >
 > 🔗 相關閱讀：
-> - [Komga 漫畫伺服器 iOS 使用指南](/zh/komga-manga-reader)
-> - [OPDS 漫畫閱讀指南](/zh/opds-manga-reader)
+> - [Komga 漫畫伺服器 iOS 使用指南](/zh/komga-manga-reader/)
+> - [OPDS 漫畫閱讀指南](/zh/opds-manga-reader/)
 > - [NAS 漫畫閱讀器：把共享資料夾變成私人漫畫庫](/zh/nas-manga-reader/)

@@ -1,7 +1,7 @@
 ---
 id: release-log-1.33
 title: 漫畫膠囊1.33版本上線~
-excerpt: 新版上線，新搞大活兒 歡迎關注~
+excerpt: "修復部分 EPUB 無法開啟與捲動模式偶發圖片模糊的問題，並補充了檔案無法開啟時的排查說明。"
 category: 公共
 readTime: 1 min read
 date: 2025年12月15日
