@@ -5,7 +5,7 @@ excerpt: "夸克网盘和 115 网盘没有原生直连入口时，如何通过 A
 category: "问答"
 readTime: "5 min read"
 date: "2026年11月21日"
-dateModified: "2026-11-21"
+dateModified: "2026-12-09"
 tags: ["夸克网盘", "115网盘", "AList", "WebDAV", "问答"]
 image: "https://mangacapsule.com/images/cloud-folder.webp"
 author:
@@ -16,7 +16,9 @@ author:
 
 **想在 iPad 上直接看夸克网盘或 115 网盘里的漫画，核心思路是在 NAS、电脑或服务器上用 AList / OpenList（或飞牛 NAS）把网盘转成标准 WebDAV 服务，再用支持 WebDAV 的漫画胶囊挂载书架。**这样 ZIP、CBZ、EPUB 等漫画不必整包下载到 iPad，按需加载翻页即可。
 
-本文由漫画胶囊开发团队维护，2026 年 11 月更新。以下说明基于当前版本能力，按钮名称和位置可能随系统与版本调整。
+本文由漫画胶囊开发团队维护，2026 年 12 月更新。以下说明基于当前版本能力，按钮名称和位置可能随系统与版本调整。
+
+> **2026 年 12 月更新提示**：漫画胶囊 **1.47 版本**已新增「夸克网盘（测试版）」原生直连入口，无需部署 AList 即可在 App 内扫码挂载流式阅读（详见 [夸克网盘 iPad/iPhone 原生直读教程](/zh/blog/quark-drive-manga-ipad)）。如果你使用的是 **115 网盘**，或希望在 NAS 上把多个网盘聚合成统一目录，仍可继续参考下方的 AList / OpenList WebDAV 方案。
 
 ## 为什么夸克网盘、115 网盘不能在 iPad 漫画 App 里直接登录阅读？
 

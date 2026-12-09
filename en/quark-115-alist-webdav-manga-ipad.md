@@ -10,7 +10,7 @@ excerpt: >-
 category: Q&A
 readTime: 5 min read
 date: 2026年11月21日
-dateModified: '2026-11-21'
+dateModified: '2026-12-09'
 tags:
   - 夸克网盘
   - 115网盘
@@ -26,7 +26,9 @@ author:
 
 **The core idea for directly viewing comics from Quark Netdisk or 115 Netdisk on iPad is to use AList / OpenList (or fnOS NAS) on a NAS, computer, or server to turn the cloud drive into a standard WebDAV service, then mount it as a bookshelf using Manga Capsule which supports WebDAV.** This way, ZIP, CBZ, EPUB and other comics don't need to be fully downloaded to the iPad; you can load and turn pages on demand.
 
-This article is maintained by the Manga Capsule development team, updated November 2026. The following instructions are based on the current version's capabilities; button names and positions may change with system and version updates.
+This article is maintained by the Manga Capsule development team, updated December 2026. The following instructions are based on the current version's capabilities; button names and positions may change with system and version updates.
+
+> **December 2026 Update**: **Manga Capsule 1.47** now includes native **Quark Drive (Beta)** mounting—scan a QR code inside the app to stream without setting up AList (see our [Quark Drive Native iPad Streaming Guide](/en/blog/quark-drive-manga-ipad)). If you use **115 Drive** or prefer aggregating multiple clouds on a home NAS, continue with the AList / OpenList WebDAV guide below.
 
 ## Why can't Quark Netdisk and 115 Netdisk be logged in directly in iPad manga apps?
 
